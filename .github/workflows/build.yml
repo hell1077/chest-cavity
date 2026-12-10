@@ -12,14 +12,13 @@ jobs:
         working-directory: "chest cavity fabric Minecraft 26.3 remake/chest-cavity-opener"
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: 25
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: current
-          build-root-directory: "chest cavity fabric Minecraft 26.3 remake/chest-cavity-opener"
       - run: gradle build
       - uses: actions/upload-artifact@v4
         with:

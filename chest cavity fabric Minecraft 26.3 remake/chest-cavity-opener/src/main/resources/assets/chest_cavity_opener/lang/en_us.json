@@ -1,0 +1,15 @@
+{
+  "itemGroup.chest_cavity_opener": "Chest Cavity Opener",
+  "container.chest_cavity_opener.cavity": "%s - Chest Cavity",
+  "item.chest_cavity_opener.chest_cavity_opener": "Chest Cavity Opener",
+  "item.chest_cavity_opener.heart": "Heart",
+  "item.chest_cavity_opener.lung": "Lung",
+  "item.chest_cavity_opener.liver": "Liver",
+  "item.chest_cavity_opener.kidney": "Kidney",
+  "item.chest_cavity_opener.stomach": "Stomach",
+  "item.chest_cavity_opener.intestine": "Intestine",
+  "item.chest_cavity_opener.spleen": "Spleen",
+  "container.chest_cavity_opener.own_cavity": "Your Chest Cavity",
+  "item.chest_cavity_opener.organ_of": "%1$s of %2$s",
+  "message.chest_cavity_opener.players_disabled": "Opening other players is disabled on this server"
+}

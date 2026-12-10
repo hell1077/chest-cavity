@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "minecraft:shears",
+    "minecraft:diamond"
+  ],
+  "result": {
+    "id": "chest_cavity_opener:chest_cavity_opener",
+    "count": 1
+  }
+}

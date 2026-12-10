@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "chest_cavity_opener",
+  "version": "${version}",
+  "name": "Chest Cavity Opener",
+  "description": "Ouvrez la cage thoracique de n importe quel mob comme un coffre et récupérez ses organes.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/chest_cavity_opener/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["fr.chestcavityopener.ChestCavityOpenerMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

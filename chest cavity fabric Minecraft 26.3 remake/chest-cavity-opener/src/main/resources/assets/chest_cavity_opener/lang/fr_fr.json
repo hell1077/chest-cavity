@@ -1,0 +1,15 @@
+{
+  "itemGroup.chest_cavity_opener": "Chest Cavity Opener",
+  "container.chest_cavity_opener.cavity": "%s - Cage thoracique",
+  "item.chest_cavity_opener.chest_cavity_opener": "Ouvre-cage thoracique",
+  "item.chest_cavity_opener.heart": "Coeur",
+  "item.chest_cavity_opener.lung": "Poumon",
+  "item.chest_cavity_opener.liver": "Foie",
+  "item.chest_cavity_opener.kidney": "Rein",
+  "item.chest_cavity_opener.stomach": "Estomac",
+  "item.chest_cavity_opener.intestine": "Intestin",
+  "item.chest_cavity_opener.spleen": "Rate",
+  "container.chest_cavity_opener.own_cavity": "Votre cage thoracique",
+  "item.chest_cavity_opener.organ_of": "%1$s de %2$s",
+  "message.chest_cavity_opener.players_disabled": "L'ouverture des autres joueurs est désactivée sur ce serveur"
+}
